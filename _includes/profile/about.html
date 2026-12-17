@@ -1,14 +1,135 @@
-<div class="hero"><img src="/images/mali.webp" alt="Ankur Mali"><div><small>University of South Florida</small>
+<div class="bio">
+<img class="portrait" src="/images/mali.webp" width="800" height="960" alt="Ankur Mali">
+<div class="identity">
 <h1>Ankur Mali</h1>
-<p class="lead">Assistant Professor · Computer Science &amp; Engineering</p>
-<p>I study how neural networks learn, what they can remember, and when we can trust their predictions. I founded and direct the <a href="https://tkai-lab-mali.github.io/">Trustworthy Knowledge-Driven AI Lab</a> in USF’s Bellini College of Artificial Intelligence, Cybersecurity and Computing.</p>
-<div class="links"><a class="button" href="/publications/">Publications →</a><a href="https://scholar.google.com/citations?user=ogxlzgcAAAAJ">Google Scholar ↗</a><a href="https://tkai-lab-mali.github.io/">TKAI Lab ↗</a></div></div></div>
-<section><div class="bar"><h2>Recent news</h2><a href="/news/">All news →</a></div><div class="row"><time>2026</time><div><a href="https://doi.org/10.1093/pnasnexus/pgag309">CatRange</a> appeared in <em>PNAS Nexus</em>. We studied how to predict kinetic ranges for enzyme variants.</div></div>
-<div class="row"><time>Oct 2026</time><div>Benjamin Prada, Shion Matsumoto and I released <a href="https://arxiv.org/abs/2610.36139">SpatialPC</a>, a preprint on how local learning signals travel through deep networks.</div></div>
+<p class="position">Assistant Professor of Computer Science and Engineering<br><a href="https://www.usf.edu/ai-cybersecurity-computing/people/faculty/mali-ankur.aspx">University of South Florida</a></p>
+</div>
+<div class="summary">
+<p>I direct the <a href="https://tkai-lab-mali.github.io/">Trustworthy Knowledge-Driven AI Lab</a> at USF’s Bellini College of Artificial Intelligence, Cybersecurity and Computing. I study what neural networks can compute and how they learn from local signals. My group builds neural automata, develops learning algorithms informed by neuroscience and information theory, and works with geoscientists and biologists to test models against experimental data.</p>
+<p>I earned my PhD in Informatics at Penn State in 2022, advised by <a href="https://clgiles.ist.psu.edu/">C. Lee Giles</a>.</p>
+<div class="refs"><a href="mailto:ankurarjunmali@usf.edu">Email</a> <a href="https://scholar.google.com/citations?user=ogxlzgcAAAAJ">Google Scholar</a> <a href="https://github.com/AnkurMali">GitHub</a> <a href="https://tkai-lab-mali.github.io/">TKAI Lab</a> <a href="/cv/">Curriculum vitae</a></div>
+</div></div>
+<aside class="award" aria-label="Research award">
+<svg class="rosette" width="48" height="56" viewBox="0 0 48 56" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+<path d="m14 34-6 18 10-5 5 6 2-14M34 34l6 18-10-5-5 6-2-14"/>
+<path d="M24 2l5 3 6 .5 3 5 5 3v6l2 5-4 5-1.5 5-6 1-4 4-5.5-1-5.5 1-4-4-6-1L7 29.5l-4-5 2-5v-6l5-3 3-5 6-.5z"/>
+<circle cx="24" cy="21" r="13"/><path d="m24 13 2.4 5 5.6.7-4.1 4 1 5.5-4.9-2.6-4.9 2.6 1-5.5-4.1-4 5.6-.7Z" fill="currentColor" stroke="none"/></svg>
+<div><h2><a href="https://armarocks.org/wp-content/uploads/2025-ARMA-Awards.pdf#page=1">2025 ARMA Rock Mechanics Research Award</a></h2>
+<p>The American Rock Mechanics Association honored our team for a <em>Nature Communications</em> study of microearthquakes and rock permeability.</p></div>
+<a class="awardlink" href="#permeability">View study ↓</a></aside>
+<div id="research">
+<nav class="index" aria-label="Research areas"><strong>Research</strong><a href="#automata">Neural automata</a><a href="#learning">Learning &amp; information</a><a href="#science">AI for science</a></nav>
+<section class="topic" id="automata"><h2><span>01</span>Neural automata and formal languages</h2>
+<div class="pair"><div class="study" id="memory">
+<div class="prose"><h3>From stacks to Turing machines</h3><p>We proved that a finite-precision neural controller can simulate a pushdown automaton (nnPDA) with one stack and a Turing machine (nnTM) with two. The key is a stable, differentiable stack whose storage can grow with the computation.</p><div class="refs"><a href="https://doi.org/10.1109/TAI.2021.3055167">IEEE TAI</a> <a href="https://proceedings.mlr.press/v153/mali21a.html">ICGI 2021</a> <a href="https://doi.org/10.1016/j.ins.2023.120034">Information Sciences 2024</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-stack">Stack operations</button><button type="button" aria-pressed="false" aria-controls="fig-controller">Neural PDA</button></div>
+<figure id="fig-stack">
+<button class="expand" type="button" aria-label="Enlarge stack operations figure"><img src="/images/research/stack.webp" width="1601" height="1188" alt="Two steps of a recurrent controller. The action unit (green) and correction unit (red) change the stack as the network reads a sequence." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://proceedings.mlr.press/v153/mali21a/mali21a.pdf#page=8">Mali et al., ICGI 2021, Fig. 1</a></figcaption>
+</figure>
+<figure id="fig-controller">
+<button class="expand" type="button" aria-label="Enlarge neural pda figure"><img src="/images/research/controller.webp" width="1601" height="781" alt="The controller combines its state, the next input and the top of the stack to determine the next state and stack operation." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://arxiv.org/pdf/2006.03651#page=18">Stogin, Mali & Giles, Fig. 2</a></figcaption>
+</figure></div>
+</div><div class="study" id="languages">
+<div class="prose"><h3>What do recurrent networks learn?</h3><p>We trained LSTMs and second-order recurrent networks on strings up to 40 symbols long and tested them up to 500. On counting and nested-parenthesis tasks, accuracy fell sharply when invalid strings closely resembled valid ones.</p><div class="refs"><a href="https://proceedings.mlr.press/v284/dave25a.html">NeSy 2025</a> <a href="https://arxiv.org/abs/2309.14691">Formal hierarchy</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-grammar">Length test</button><button type="button" aria-pressed="false" aria-controls="fig-states">Hidden states</button></div>
+<figure id="fig-grammar">
+<button class="expand" type="button" aria-label="Enlarge length test figure"><img src="/images/research/grammar.webp" width="1601" height="989" alt="Accuracy on longer strings for LSTMs (top) and second-order recurrent networks (bottom). The two curves distinguish training all layers from training only the classifier." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://raw.githubusercontent.com/mlresearch/v284/main/assets/dave25a/dave25a.pdf#page=15">Dave et al., NeSy 2025, Fig. 5</a></figcaption>
+</figure>
+<figure id="fig-states">
+<button class="expand" type="button" aria-label="Enlarge hidden states figure"><img src="/images/research/states.webp" width="1601" height="562" alt="The hidden state of a second-order recurrent network changes as it reads two strings of parentheses from the Dyck-1 task." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://raw.githubusercontent.com/mlresearch/v284/main/assets/dave25a/dave25a.pdf#page=8">Dave et al., NeSy 2025, Fig. 3</a></figcaption>
+</figure></div>
+</div></div>
+<p class="related">We also study how <a href="https://proceedings.mlr.press/v284/mamidala25a.html">Local RetoMaton</a> uses retrieval to support language model reasoning, and how physical constraints shape the <a href="https://arxiv.org/abs/2509.19161">complexity of realizable circuits</a>.</p></section>
+<section class="topic" id="learning"><h2><span>02</span>Local learning and information theory</h2>
+<div class="pair"><div class="study" id="pc">
+<div class="prose"><h3>Predictive coding (PC)</h3><p>In predictive coding, each connection learns from the error at the neuron it feeds. We showed how these local updates can shorten the combined description of a model and its prediction errors. SpatialPC studies how far the error signals must travel.</p><div class="refs"><a href="https://doi.org/10.1016/j.neunet.2025.108161">Neural Networks survey</a> <a href="https://arxiv.org/abs/2505.14635">PC and MDL</a> <a href="https://arxiv.org/abs/2610.36139">SpatialPC</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-pc">Learning rule</button><button type="button" aria-pressed="false" aria-controls="fig-pc-mdl">MDL experiment</button><button type="button" aria-pressed="false" aria-controls="fig-spatial">SpatialPC</button></div>
+<figure id="fig-pc">
+<button class="expand" type="button" aria-label="Enlarge learning rule figure"><img src="/images/research/pc.webp" width="1501" height="822" alt="The red unit marks the source of the error signal. Backpropagation differentiates the output loss. In predictive coding the synapse updates using the prediction error at the receiving unit." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://arxiv.org/pdf/2308.07870#page=5">Salvatori et al., Fig. 3a</a></figcaption>
+</figure>
+<figure id="fig-pc-mdl">
+<button class="expand" type="button" aria-label="Enlarge mdl experiment figure"><img src="/images/research/pc-mdl.webp" width="1501" height="742" alt="Mean two-part description length over 1,000 random seeds in a small network. The bands show one standard deviation. The simulation used a 2–2–1 network trained on synthetic data." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://arxiv.org/pdf/2505.14635#page=9">Prada et al., Fig. 1</a></figcaption>
+</figure>
+<figure id="fig-spatial">
+<button class="expand" type="button" aria-label="Enlarge spatialpc figure"><img src="/images/research/spatial.webp" width="1501" height="467" alt="The grid preserves the sequence of computations while shortening the graph distance from the loss to the states. Distance measures reachability, not convergence time." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://arxiv.org/pdf/2610.36139#page=3">Prada, Matsumoto & Mali, Fig. 1</a></figcaption>
+</figure></div>
+</div><div class="study" id="alignment">
+<div class="prose"><h3>Local representation alignment (LRA)</h3><p>In LRA, feedback gives each hidden layer a target for its activity. The layer then adjusts its weights to move toward that target. We compared two ways to compute targets and visualized how the network separates clothing categories across successive layers.</p><div class="refs"><a href="https://arxiv.org/abs/1803.01834">Original paper</a> <a href="https://doi.org/10.1609/aaai.v33i01.33014651">AAAI 2019</a> <a href="https://doi.org/10.1609/aaai.v37i8.26118">Recursive LRA</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-lra-embeddings">Representations</button><button type="button" aria-pressed="false" aria-controls="fig-lra">Target calculation</button></div>
+<figure id="fig-lra-embeddings">
+<button class="expand" type="button" aria-label="Enlarge representations figure"><img src="/images/research/lra-embeddings.webp" width="1501" height="520" alt="The same Fashion-MNIST examples projected with t-SNE at three successive hidden layers of a network trained with LRA feedback. Colors distinguish the ten classes." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://arxiv.org/pdf/1803.01834#page=20">Ororbia et al., Fig. 6g–i</a></figcaption>
+</figure>
+<figure id="fig-lra">
+<button class="expand" type="button" aria-label="Enlarge target calculation figure"><img src="/images/research/lra.webp" width="1501" height="668" alt="Two ways to form a local target. The left method differentiates a local loss through the layer. The right method uses a feedback matrix to pass the discrepancy to the layer below." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://arxiv.org/pdf/1803.01834#page=4">Ororbia et al., Fig. 1</a></figcaption>
+</figure></div>
+</div></div><div class="study wide" id="mdl">
+<div class="prose"><small>UAI 2026 &nbsp; · &nbsp; Minimum description length</small><h3>Curvature-weighted capacity allocation</h3><p>We used minimum description length (MDL) and loss curvature to allocate a fixed budget across transformer layers. On Mistral-7B, mean accuracy across five tasks rose from 80.41% with LayerIF to 83.07% with our rule when using all influence scores. On Gemma-7B, the two methods were effectively tied.</p><div class="refs"><a href="https://proceedings.mlr.press/v337/amaefuna26a.html">UAI proceedings</a> <a href="https://raw.githubusercontent.com/mlresearch/v337/main/assets/amaefuna26a/amaefuna26a.pdf#page=6">Paper PDF</a></div></div>
+<div class="gallery">
+<figure id="fig-uai">
+<button class="expand" type="button" aria-label="Enlarge allocation rule figure"><img src="/images/research/uai.webp" width="1601" height="898" alt="Curvature-adjusted layer scores guide two optimization problems. High-scoring layers receive additional capacity, while lower-scoring layers can absorb more pruning. The bars are schematic." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://raw.githubusercontent.com/mlresearch/v337/main/assets/amaefuna26a/amaefuna26a.pdf#page=6">Amaefuna et al., UAI 2026, Fig. 1</a></figcaption>
+</figure></div>
+</div></section>
+<section class="topic" id="science"><h2><span>03</span>AI for science</h2>
+<div class="study wide" id="permeability">
+<div class="prose"><small>Geophysics &nbsp; · &nbsp; 2025 ARMA award</small><h3>Rock permeability and microearthquakes</h3><p>How much more easily can fluid flow through rock after a fracture slips? I helped develop the methods and software for a recurrent model that estimates permeability from microearthquakes. We transferred the model between two field sites, EGS Collab and Utah FORGE. Fracture mechanics helped explain why the change in permeability scales with seismic moment.</p><div class="refs"><a href="https://doi.org/10.1038/s41467-024-46238-3">Nature Communications 2024</a> <a href="https://armarocks.org/wp-content/uploads/2025-ARMA-Awards.pdf#page=1">ARMA award record</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-seismicity">Field observations</button><button type="button" aria-pressed="false" aria-controls="fig-permeability">Cross-site predictions</button></div>
+<figure id="fig-seismicity">
+<button class="expand" type="button" aria-label="Enlarge field observations figure"><img src="/images/research/seismicity.webp" width="1741" height="510" alt="Three stages of hydraulic stimulation at Utah FORGE. Each point represents a microearthquake. Color encodes timing and symbol size reflects magnitude." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://www.nature.com/articles/s41467-024-46238-3/figures/4">Yu et al., 2024, Fig. 4</a> <a class="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+</figure>
+<figure id="fig-permeability">
+<button class="expand" type="button" aria-label="Enlarge cross-site predictions figure"><img src="/images/research/permeability.webp" width="1851" height="1380" alt="Observed and predicted permeability for EGS Collab (top) and Utah FORGE (bottom). In each row the model began with training at the other field site." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://www.nature.com/articles/s41467-024-46238-3/figures/6">Yu et al., 2024, Fig. 6</a> <a class="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+</figure></div>
+</div><div class="pair"><div class="study" id="pinn">
+<div class="prose"><h3>Physics-informed neural networks</h3><p>We trained physics-informed neural networks (PINNs) to estimate shear stress and slip rate from ultrasonic measurements of a laboratory fault. Incorporating the mechanics of the fault improved slip-rate predictions when only 5% of the experimental data were available for training.</p><div class="refs"><a href="https://doi.org/10.1038/s41467-023-39377-6">Nature Communications 2023</a> <a href="https://github.com/prabhavborate92/PINN_Paper">Code and models</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-pinn">Physics constraints</button><button type="button" aria-pressed="false" aria-controls="fig-fault">Slip measurements</button></div>
+<figure id="fig-pinn">
+<button class="expand" type="button" aria-label="Enlarge physics constraints figure"><img src="/images/research/pinn.webp" width="1601" height="681" alt="The network maps ultrasonic measurements to shear stress and slip rate. Training combines data errors with penalties for violating the physical constraints." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://www.nature.com/articles/s41467-023-39377-6/figures/3">Borate et al., 2023, Fig. 3</a> <a class="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+</figure>
+<figure id="fig-fault">
+<button class="expand" type="button" aria-label="Enlarge slip measurements figure"><img src="/images/research/fault.webp" width="1601" height="1175" alt="One laboratory slip cycle. Left and right columns compare predictions using 70% and 5% of the data for training. The lower panels show the slip rate near failure." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://www.nature.com/articles/s41467-023-39377-6/figures/6">Borate et al., 2023, Fig. 6</a> <a class="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+</figure></div>
+</div><div class="study" id="enzymes">
+<div class="prose"><h3>CatRange and enzyme kinetics</h3><p>How does a mutation change an enzyme’s activity? We trained CatRange on 27,176 enzyme–substrate records to predict order-of-magnitude ranges for catalytic turnover (<i>k</i><sub>cat</sub>) and the Michaelis constant (<i>K</i><sub>M</sub>). The model detected activity losses from mutations at catalytic sites.</p><div class="refs"><a href="https://doi.org/10.1093/pnasnexus/pgag309">PNAS Nexus 2026</a> <a href="https://github.com/TKAI-LAB-Mali/CatRange">Code and data</a></div></div>
+<div class="gallery"><div class="switch" role="group" aria-label="Choose a figure" hidden><button type="button" aria-pressed="true" aria-controls="fig-pafa">Active site</button><button type="button" aria-pressed="false" aria-controls="fig-catrange">CatRange model</button></div>
+<figure id="fig-pafa">
+<button class="expand" type="button" aria-label="Enlarge active site figure"><img src="/images/research/pafa.webp" width="900" height="648" alt="The active site of the enzyme PafA, including residue R164 and the reaction mechanism. Changes near this site can alter catalytic activity." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://doi.org/10.1093/pnasnexus/pgag309">Sajeevan et al., 2026, Fig. 7A</a> <a class="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+</figure>
+<figure id="fig-catrange">
+<button class="expand" type="button" aria-label="Enlarge catrange model figure"><img src="/images/research/catrange.webp" width="1601" height="1184" alt="CatRange combines representations of the protein sequence and the substrate to classify turnover and Michaelis constants into order-of-magnitude ranges." loading="lazy"><span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></button>
+<figcaption><a href="https://doi.org/10.1093/pnasnexus/pgag309">Sajeevan et al., 2026, Fig. 2</a> <a class="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+</figure></div>
+</div></div></section></div>
+<dialog aria-labelledby="figure-title" id="reader">
+<div class="tools"><h3 id="figure-title"></h3><button type="button" class="zoom">Zoom in</button><form method="dialog"><button aria-label="Close figure">Close ×</button></form></div>
+<div class="canvas" tabindex="0" aria-label="Figure, scroll to pan when enlarged"><img alt=""></div>
+<p></p><div class="source"></div></dialog>
+<section class="block"><div class="bar"><h2>Recent news</h2><a href="/news/">All news →</a></div><div class="row"><time>Oct 2026</time><div>Benjamin Prada, Shion Matsumoto and I released <a href="https://arxiv.org/abs/2610.36139">SpatialPC</a>, a preprint on how local learning signals travel through deep networks.</div></div>
 <div class="row"><time>Sep 2026</time><div>I joined <a href="https://video.wedu.org/video/sep-25-2026-aya0ad/">Florida This Week on WEDU PBS</a> to discuss how AI is changing everyday life.</div></div>
-</section>
-<section><div class="bar"><h2>Research</h2><a href="/publications/">All publications →</a></div><div class="grid">
-<div><h3>Learning from local errors</h3><p>Can each layer learn from nearby signals? We study how predictive coding changes the cost of training deep networks.</p><p><a href="https://arxiv.org/abs/2610.36139">SpatialPC ↗</a></p></div>
-<div><h3>Memory and reasoning</h3><p>We use formal languages to test whether recurrent networks can count, track nested structures and generalize to longer sequences.</p><p><a href="https://proceedings.mlr.press/v284/dave25a.html">NeSy paper ↗</a></p></div>
-<div><h3>AI for science</h3><p>We work with scientists to predict how fluids move through fractured rock and how mutations affect enzyme activity.</p><p><a href="https://doi.org/10.1038/s41467-024-46238-3">Nature Communications ↗</a></p></div></div></section>
-<section><h2>Background</h2><p>I earned my PhD in Informatics at Penn State in 2022, advised by <a href="https://clgiles.ist.psu.edu/">C. Lee Giles</a>. Before graduate school, I worked in industry after earning a bachelor’s degree in Computer Engineering from the University of Pune in 2013.</p></section><section><h2>Professional service</h2><p>Associate editor, <a href="https://link.springer.com/journal/11063/editorial-board">Neural Processing Letters</a>. Area chair, ICASSP 2025 and 2026.</p><p><strong>Reviewer recognition</strong><br>ICML 2026 Gold Reviewer · <a href="https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee">CVPR 2026 Outstanding Reviewer</a></p><p><strong>Conference reviewer</strong><br>ACL, EMNLP, CVPR, ICCV and ECCV</p><p><strong>Journal reviewer</strong><br>IEEE Transactions on Neural Networks and Learning Systems (TNNLS), IEEE Transactions on Artificial Intelligence (TAI), Artificial Intelligence (AIJ) and Nature</p></section><section><h2>Working with me</h2><p>Interested in a PhD, a master’s thesis or an independent study? Read the <a href="https://tkai-lab-mali.github.io/join/">TKAI application instructions</a> and tell me which research question you want to pursue and how your experience prepares you to tackle it.</p></section>
+<div class="row"><time>Sep 2026</time><div><a href="https://doi.org/10.1093/pnasnexus/pgag309">CatRange</a> appeared in <em>PNAS Nexus</em>. We studied how to predict kinetic ranges for enzyme variants.</div></div></section>
+<section class="block"><h2>Professional service</h2>
+<dl><dt>Editorial service</dt><dd>Associate Editor, <a href="https://link.springer.com/journal/11063/editorial-board">Neural Processing Letters</a></dd>
+<dt>Area chair</dt><dd>ICASSP 2025 and 2026</dd>
+<dt>Reviewer recognition</dt><dd>ICML 2026 Gold Reviewer &nbsp; · &nbsp; <a href="https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee">CVPR 2026 Outstanding Reviewer</a></dd>
+<dt>Conference reviewing</dt><dd>ACL, EMNLP, CVPR, ICCV and ECCV</dd>
+<dt>Journal reviewing</dt><dd>IEEE Transactions on Neural Networks and Learning Systems, IEEE Transactions on Artificial Intelligence, Artificial Intelligence and Nature</dd></dl></section>
+<section class="block"><h2>Prospective students</h2><p>I advise doctoral, master’s and undergraduate researchers at USF. If you are interested in joining the lab, please read the <a href="https://tkai-lab-mali.github.io/join/">TKAI application instructions</a> and tell me which question you would like to investigate.</p></section>
+<section class="block fund"><h2>Research support</h2><p>I thank these organizations for their past and ongoing support of the TKAI Lab.</p><div class="logos"><a href="https://cic.northeastern.edu/"><span><img src="/images/research/CIC.png" alt=""></span>Center for Inclusive Computing at Northeastern University</a>
+<a href="https://fcbhw.org/"><span><img src="/images/research/FCBHW.png" alt=""></span>Florida Center for Behavioral Health Workforce</a>
+<a href="https://www.army.mil/TDAC"><span><img src="/images/research/tdac.png" alt=""></span>U.S. Army Transformation Decision Analysis Center</a>
+<a href="https://www.fdot.gov/"><span><img src="/images/research/fdot_logo_color.png" alt=""></span>Florida Department of Transportation</a>
+</div></section>
