@@ -508,3 +508,23 @@ article h3,article p,.versions{overflow-wrap:anywhere}
   #symbolic-llms .switch{justify-content:flex-start;gap:5px 16px}
   #symbolic-llms .expand span{top:-6px}
 }
+/* Activation functions and learning dynamics */
+.research-column .activation-choices{gap:clamp(10px,1vw,15px);flex-wrap:wrap}
+#activations small{display:block;margin-bottom:7px}
+#activations .switch{column-gap:clamp(12px,1.55vw,20px)}
+#activations .expand{padding-inline:10px}
+#activations .expand span{top:-4px;right:-4px}
+#activations .activation-equation{display:inline-block;white-space:nowrap;font:500 1.02em/1.1 var(--serif);color:var(--green)}
+.activation-equation sup{font-size:.7em}
+#local-learning{max-width:none;margin:31px 0 25px;padding:26px 0 0;border-top:1px solid var(--line)}
+@media(min-width:761px){
+  #activations .expand img{height:clamp(202px,22vw,277px)}
+  #activations .expand span{width:26px;height:26px}
+}
+@media(max-width:760px){
+  #activations .expand{padding-inline:0}
+  #activations .switch{column-gap:12px}
+  #activations .expand img{max-height:320px}
+  #activations .expand span{top:-8px;right:0}
+  #local-learning{margin:25px 0 22px;padding-top:21px}
+}
