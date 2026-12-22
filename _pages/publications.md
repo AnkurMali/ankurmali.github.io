@@ -1,7 +1,7 @@
 ---
 layout: profile
 title: "Publications"
-excerpt: "Search research papers, preprints and datasets by Ankur Mali and collaborators."
+excerpt: "Publications and research materials by Ankur Mali and collaborators, 2013–2026."
 permalink: /publications/
 ---
 {% include profile/publications.html %}

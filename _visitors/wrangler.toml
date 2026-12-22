@@ -1,0 +1,17 @@
+name = "ankurmali-profile-visits"
+main = "worker.mjs"
+compatibility_date = "2025-11-01"
+workers_dev = true
+preview_urls = false
+send_metrics = false
+
+[observability]
+enabled = false
+
+[[durable_objects.bindings]]
+name = "VISITS"
+class_name = "CountryTotals"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CountryTotals"]

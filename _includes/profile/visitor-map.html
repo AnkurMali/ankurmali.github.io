@@ -1,0 +1,35 @@
+<div class="mode" id="visitor-map" hidden>
+  <div class="impact">
+    <div><h3>Site visits by country and territory</h3><p id="visit-summary" role="status">Loading visits…</p></div>
+    <div class="periods" role="group" aria-label="Visitor map period">
+      <button type="button" data-period="all" aria-pressed="true">All time</button>
+      <button type="button" data-period="month" aria-pressed="false">Last 30 days</button>
+    </div>
+  </div>
+  <div id="visit-preview" hidden><span>Offline preview · Illustrative data only · Visit tracking disabled</span><button type="button">Hide examples</button></div>
+  <div class="geo">
+    <div class="globe">
+      <div class="status"><span id="visit-place" aria-live="polite">Select a location</span><span id="visit-period"></span></div>
+      <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="World map of visits by country or territory. All published counts are also listed by location." viewBox="0 0 1000 453" class="visitor-atlas">
+        <g class="land"></g><g class="islands"></g>
+        <g class="focus-ring" visibility="hidden" pointer-events="none"><circle r="8" fill="none" stroke="white" stroke-width="6"/><circle r="8" fill="none" stroke="#a65b0e" stroke-width="3"/></g>
+      </svg>
+      <div class="color-scale" aria-label="Visits per location">
+        <span><i class="level0"></i>Unreported</span><span><i class="level1"></i>3–9</span><span><i class="level2"></i>10–24</span><span><i class="level3"></i>25–49</span><span><i class="level4"></i>50–99</span><span><i class="level5"></i>100+</span>
+      </div>
+    </div>
+    <div class="places">
+      <label for="visit-filter">Visits by location</label>
+      <input type="search" id="visit-filter" placeholder="Find a country or territory" autocomplete="off" disabled>
+      <div class="visit-list" role="group" aria-label="Visits by country and territory"></div>
+      <p id="visit-message"></p><button id="visit-retry" type="button" hidden>Try again</button>
+    </div>
+  </div>
+  <p class="visit-note">The map displays locations with at least three visits during the selected period. The total includes all recorded visits.</p>
+  <details><summary>Counting method and privacy</summary>
+    <p>A session includes page views in a single tab until 30 minutes of inactivity. Repeat visits can generate multiple sessions. The 30-day period includes the current UTC day and the preceding 29 days.</p>
+    <p>Cloudflare estimates location from the network connection, which may reflect a VPN. The counter stores aggregate counts without cookies, precise coordinates, IP addresses, or visitor identifiers. The browser keeps the last activity time in the current tab. Global Privacy Control and Do Not Track disable counting.</p>
+    <div class="refs"><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy</a><a href="https://www.naturalearthdata.com/">Natural Earth boundaries</a><a href="https://github.com/mledoze/countries">Territory coordinates</a></div>
+  </details>
+<script id="visit-centroids" type="application/json">[["BQ",313.2,201.0],["BV",507.5,431.4],["CC",764.9,292.2],["CV",435.7,190.4],["CX",790.0,284.8],["GI",486.6,116.5],["GP",332.9,186.1],["GF",353.6,231.2],["KI",64.7,239.2],["MH",971.9,219.8],["MP",896.5,190.0],["MQ",333.9,191.9],["YT",623.5,293.4],["RE",648.6,323.6],["SJ",534.7,11.4],["TC",308.3,166.0],["TK",27.0,279.3],["UM",948.6,175.1],["VG",325.6,178.2]]</script>
+</div>

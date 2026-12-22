@@ -1,7 +1,7 @@
 ---
 layout: profile
 title: "Curriculum vitae"
-excerpt: "Academic appointments, education and service."
+excerpt: "Ankur Mali’s academic appointments, education, honors, and professional service."
 permalink: /cv/
 redirect_from: [/resume]
 ---

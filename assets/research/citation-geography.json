@@ -1,0 +1,373 @@
+{
+  "source": "OpenAlex",
+  "date": "2026-12-21",
+  "source_records": 71,
+  "profile_titles": 75,
+  "matched_titles": 66,
+  "citing_works": 1115,
+  "located_works": 1033,
+  "unlocated_works": 82,
+  "locations": 69,
+  "countries": [
+    {
+      "code": "CN",
+      "name": "China",
+      "count": 320
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "count": 302
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "count": 97
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "count": 67
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "count": 62
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "count": 49
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "count": 43
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "count": 38
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "count": 36
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "count": 33
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "count": 33
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "count": 31
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "count": 31
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "count": 23
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "count": 21
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "count": 20
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "count": 14
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "count": 12
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "count": 10
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "count": 10
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "count": 9
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "count": 8
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "count": 8
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "count": 7
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "count": 7
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "count": 6
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "count": 5
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "count": 5
+    },
+    {
+      "code": "MO",
+      "name": "Macao",
+      "count": 5
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "count": 4
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "count": 4
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "count": 4
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "count": 4
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "count": 4
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "count": 4
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "count": 3
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "count": 3
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "count": 3
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "count": 3
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "count": 3
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "count": 3
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "count": 3
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "count": 3
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "count": 2
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "count": 2
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "count": 2
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "count": 2
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "count": 2
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "count": 2
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "count": 2
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "count": 2
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "count": 2
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "count": 2
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "count": 2
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "count": 1
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "count": 1
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "count": 1
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "count": 1
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "count": 1
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "count": 1
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "count": 1
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "count": 1
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "count": 1
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "count": 1
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "count": 1
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "count": 1
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "count": 1
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "count": 1
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "count": 1
+    }
+  ],
+  "bibliographic_selection": {
+    "source": "Author-supplied Google Scholar BibTeX",
+    "rows": 84,
+    "works": 70,
+    "indexed_titles": 61,
+    "citing_works": 1103,
+    "located": 1024,
+    "locations": 68
+  },
+  "method": "OpenAlex works citing at least one matched title, with XPAC records included. Count each citing ID once overall and once per country or territory of its institutional affiliations. Include self-citations. Distinct indexed versions can have different citing IDs. The Google Scholar total has no role in geographic counts.",
+  "query": "https://api.openalex.org/works?include_xpac=true&filter=cites:W2892040300%7CW4381548220%7CW4415019933%7CW7213419845%7CW4313598299%7CW2806265050%7CW2963830987%7CW2904707853%7CW4392975542%7CW4383109249%7CW4405955807%7CW4392502341%7CW4416036255%7CW4382318598%7CW4405425965%7CW7133230455%7CW4398795091%7CW7172007625%7CW4390079566%7CW4287763144%7CW2789634097%7CW2899675933%7CW2972640350%7CW4283812483%7CW4287081108%7CW4391620442%7CW2948176064%7CW4403964171%7CW2143670490%7CW3017057183%7CW4283821555%7CW3148399155%7CW3173370172%7CW3177371376%7CW4387148213%7CW4416435782%7CW2081778688%7CW4415024598%7CW7238674395%7CW2116122869%7CW4392019692%7CW4391591209%7CW3035750682%7CW4411995932%7CW4415313838%7CW4415902906%7CW3033660213%7CW2013736676%7CW3162829301%7CW4225515416%7CW4387148215%7CW4281940211%7CW4322212424%7CW4305032516%7CW4403885691%7CW4403885742%7CW7133312726%7CW7133767441%7CW7154563433%7CW7159908492%7CW7159912525%7CW7161947827%7CW7169623708%7CW7221650451%7CW7224095899%7CW7238663798%7CW4403618695%7CW7078294101%7CW7103563639%7CW7204569970%7CW7204543749&group_by=authorships.institutions.country_code&per_page=200",
+  "located_query": "https://api.openalex.org/works?include_xpac=true&filter=cites:W2892040300%7CW4381548220%7CW4415019933%7CW7213419845%7CW4313598299%7CW2806265050%7CW2963830987%7CW2904707853%7CW4392975542%7CW4383109249%7CW4405955807%7CW4392502341%7CW4416036255%7CW4382318598%7CW4405425965%7CW7133230455%7CW4398795091%7CW7172007625%7CW4390079566%7CW4287763144%7CW2789634097%7CW2899675933%7CW2972640350%7CW4283812483%7CW4287081108%7CW4391620442%7CW2948176064%7CW4403964171%7CW2143670490%7CW3017057183%7CW4283821555%7CW3148399155%7CW3173370172%7CW3177371376%7CW4387148213%7CW4416435782%7CW2081778688%7CW4415024598%7CW7238674395%7CW2116122869%7CW4392019692%7CW4391591209%7CW3035750682%7CW4411995932%7CW4415313838%7CW4415902906%7CW3033660213%7CW2013736676%7CW3162829301%7CW4225515416%7CW4387148215%7CW4281940211%7CW4322212424%7CW4305032516%7CW4403885691%7CW4403885742%7CW7133312726%7CW7133767441%7CW7154563433%7CW7159908492%7CW7159912525%7CW7161947827%7CW7169623708%7CW7221650451%7CW7224095899%7CW7238663798%7CW4403618695%7CW7078294101%7CW7103563639%7CW7204569970%7CW7204543749,authorships.institutions.country_code:!null&per_page=1&select=id",
+  "records_query": "https://api.openalex.org/works?include_xpac=true&filter=cites:W2892040300%7CW4381548220%7CW4415019933%7CW7213419845%7CW4313598299%7CW2806265050%7CW2963830987%7CW2904707853%7CW4392975542%7CW4383109249%7CW4405955807%7CW4392502341%7CW4416036255%7CW4382318598%7CW4405425965%7CW7133230455%7CW4398795091%7CW7172007625%7CW4390079566%7CW4287763144%7CW2789634097%7CW2899675933%7CW2972640350%7CW4283812483%7CW4287081108%7CW4391620442%7CW2948176064%7CW4403964171%7CW2143670490%7CW3017057183%7CW4283821555%7CW3148399155%7CW3173370172%7CW3177371376%7CW4387148213%7CW4416435782%7CW2081778688%7CW4415024598%7CW7238674395%7CW2116122869%7CW4392019692%7CW4391591209%7CW3035750682%7CW4411995932%7CW4415313838%7CW4415902906%7CW3033660213%7CW2013736676%7CW3162829301%7CW4225515416%7CW4387148215%7CW4281940211%7CW4322212424%7CW4305032516%7CW4403885691%7CW4403885742%7CW7133312726%7CW7133767441%7CW7154563433%7CW7159908492%7CW7159912525%7CW7161947827%7CW7169623708%7CW7221650451%7CW7224095899%7CW7238663798%7CW4403618695%7CW7078294101%7CW7103563639%7CW7204569970%7CW7204543749&per_page=200&select=id,doi,title,publication_year,authorships,referenced_works&page=1",
+  "pagination": "Use page=1 through page=6. For works with 100 authors returned in a list, retrieve the individual record for complete authorships. Country codes and counts were checked against the grouped result.",
+  "codebook": "publication-index.csv maps each profile ID to all matched OpenAlex IDs. Empty citation fields mean no confirmed index match. citing-works.csv lists each citing work and the profile IDs of the papers it cites. Multiple values are separated by |."
+}

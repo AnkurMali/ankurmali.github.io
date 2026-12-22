@@ -1,7 +1,7 @@
 ---
 layout: profile
 title: "News"
-excerpt: "Research, awards, talks and student achievements at TKAI."
+excerpt: "Research publications, awards, invited talks, and student achievements at the Trustworthy Knowledge-Driven AI Lab."
 permalink: /news/
 ---
 {% include profile/news.html %}

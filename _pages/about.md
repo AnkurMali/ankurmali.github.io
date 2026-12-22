@@ -1,7 +1,7 @@
 ---
 layout: profile
 title: "Research"
-excerpt: "Ankur Mali directs the TKAI Lab at the University of South Florida. His research spans neural automata, predictive coding, minimum description length, geophysics and enzyme kinetics."
+excerpt: "Ankur Mali, University of South Florida. Research on what neural networks can represent, which rules they learn, and how they generalize to new inputs and scientific settings."
 permalink: /
 redirect_from: [/about/, /about.html]
 ---
